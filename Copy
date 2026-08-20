@@ -1,0 +1,75 @@
+<!-- Creative Portfolio Section -->
+<section id="portfolio" class="portfolio-section">
+  <div class="container">
+    <h2 class="section-title">Creative Portfolio</h2>
+    <p class="section-subtitle">A collection of B2B brand storytelling, multi-channel copy, and strategic digital campaigns.</p>
+
+    <!-- Filter Buttons -->
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="all">All Work</button>
+      <button class="filter-btn" data-filter="campaigns">Campaigns & Video</button>
+      <button class="filter-btn" data-filter="email">Email & Nurture</button>
+      <button class="filter-btn" data-filter="social">Social & Ad Copy</button>
+      <button class="filter-btn" data-filter="content">Articles & Infographics</button>
+    </div>
+
+    <!-- Portfolio Grid -->
+    <div class="portfolio-grid">
+
+      <!-- Item 1: High-Level Branding / Video Script -->
+      <div class="portfolio-card" data-category="campaigns">
+        <div class="card-tag">Conceptual Video & Storytelling</div>
+        <h3>VMworld / Explore Keynote & Vision Script</h3>
+        <p class="card-brand">VMware</p>
+        <p class="card-desc">Authored executive keynote scripts and video storytelling arcs that translated complex multi-cloud architecture and enterprise security into an inspiring vision for global IT leaders.</p>
+        <a href="#" class="card-link" target="_blank">View Video Script & Case Study &rarr;</a>
+      </div>
+
+      <!-- Item 2: Lead Nurture Email Sequence -->
+      <div class="portfolio-card" data-category="email">
+        <div class="card-tag">B2B Lead Nurture</div>
+        <h3>Enterprise Cloud Infrastructure Nurture Sequence</h3>
+        <p class="card-brand">VMware</p>
+        <p class="card-desc">Developed a 5-touch email nurture workflow targeting CIOs and IT directors. Distilled technical specifications into benefit-driven copy that drove demo bookings through full-funnel engagement.</p>
+        <a href="#" class="card-link" target="_blank">View Email Nurture Flow &rarr;</a>
+      </div>
+
+      <!-- Item 3: Social & Paid Ad Copy Suite -->
+      <div class="portfolio-card" data-category="social">
+        <div class="card-tag">Paid Social & SEM</div>
+        <h3>Multi-Channel Paid Social & Search Campaign</h3>
+        <p class="card-brand">Critical Mass</p>
+        <p class="card-desc">Wrote high-converting LinkedIn ad variants, Google SEM copy, and banner headlines for global B2B clients, testing messaging frameworks against persona pain points to maximize CTR.</p>
+        <a href="#" class="card-link" target="_blank">View Ad Copy Deck &rarr;</a>
+      </div>
+
+      <!-- Item 4: Thought Leadership Article -->
+      <div class="portfolio-card" data-category="content">
+        <div class="card-tag">Thought Leadership & SEO</div>
+        <h3>Demystifying Multi-Cloud Governance Article</h3>
+        <p class="card-brand">VMware</p>
+        <p class="card-desc">Authored long-form B2B thought leadership articles optimized for SEO, translating dense enterprise IT concepts into actionable insights for senior executives.</p>
+        <a href="#" class="card-link" target="_blank">Read Published Article &rarr;</a>
+      </div>
+
+      <!-- Item 5: Infographic & Visual Copy -->
+      <div class="portfolio-card" data-category="content">
+        <div class="card-tag">Infographics & Data Storytelling</div>
+        <h3>Global Threat Intelligence & Security Trends</h3>
+        <p class="card-brand">Akamai Technologies</p>
+        <p class="card-desc">Partnered with design and research teams to distill complex cybersecurity analytics into clear narrative callouts, iconography copy, and visual data summaries.</p>
+        <a href="#" class="card-link" target="_blank">View Security Infographic &rarr;</a>
+      </div>
+
+      <!-- Item 6: Landing Page & CX Copy -->
+      <div class="portfolio-card" data-category="campaigns">
+        <div class="card-tag">Landing Page & Campaign CX</div>
+        <h3>Global Brand Engagement Launch Page</h3>
+        <p class="card-brand">Critical Mass / VMware</p>
+        <p class="card-desc">Structured content hierarchy, benefit-driven messaging, and CTA placements for high-traffic event and product landing pages, increasing conversion rate and audience retention.</p>
+        <a href="#" class="card-link" target="_blank">View Interactive Landing Page &rarr;</a>
+      </div>
+
+    </div>
+  </div>
+</section>
